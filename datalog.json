@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-12-28T11:23:03.448817+00:00",
+  "version": 1,
+  "entries": [
+    {
+      "id": "5cbc83ae",
+      "timestamp": "2026-12-28T11:23:03.448886+00:00",
+      "app": "code",
+      "action": "open",
+      "content": "coding project",
+      "category": "productive",
+      "duration_seconds": 1800.0,
+      "note": ""
+    },
+    {
+      "id": "c77f494d",
+      "timestamp": "2026-12-28T11:23:03.561295+00:00",
+      "app": "Firefox",
+      "action": "open",
+      "content": "research",
+      "category": "productive",
+      "duration_seconds": 600.0,
+      "note": ""
+    },
+    {
+      "id": "79dc53fc",
+      "timestamp": "2026-12-28T11:23:03.683365+00:00",
+      "app": "code",
+      "action": "close",
+      "content": "coding project",
+      "category": "productive",
+      "duration_seconds": 0.234269,
+      "note": ""
+    },
+    {
+      "id": "aadba038",
+      "timestamp": "2026-12-28T11:23:03.785472+00:00",
+      "app": "Firefox",
+      "action": "close",
+      "content": "research",
+      "category": "productive",
+      "duration_seconds": 0.224041,
+      "note": ""
+    }
+  ],
+  "app_stats": {
+    "code": {
+      "opens": 1,
+      "closes": 1,
+      "total_seconds": 1800.23,
+      "last_seen": "2026-12-28T11:23:03.683365+00:00"
+    },
+    "Firefox": {
+      "opens": 1,
+      "closes": 1,
+      "total_seconds": 600.22,
+      "last_seen": "2026-12-28T11:23:03.785472+00:00"
+    }
+  },
+  "content_stats": {
+    "coding project": 2,
+    "research": 2
+  }
+}
